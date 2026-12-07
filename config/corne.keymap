@@ -36,8 +36,8 @@
 // | BTCLR| BT1 | BT2 | BT3 | BT4 |  ~  |   |  0  |  1  |  2  |  3  |  /  |  +  |
 //                    | GUI |     | SPC |   | ENT |     | ALT |
                         bindings = <
-   &bt EXCL   &kp AT       &kp HASH     &kp DLLR     &bt PRCNT    &kp CARET   &kp AMP   &kp N7  &kp N8  &kp N9 &kp LPAR        &kp RPAR
-   &bt GT     &bt LT       &kp SEMI     &kp COLON    &kp LBKT     &kp RBKT    &kp EQUAL &kp N4  &kp N5  &kp N6 &kp KP_MULTIPLY &kp MINUS
+   &kp EXCL   &kp AT       &kp HASH     &kp DLLR     &bt PRCNT    &kp CARET   &kp AMP   &kp N7  &kp N8  &kp N9 &kp LPAR        &kp RPAR
+   &kp GT     &kp LT       &kp SEMI     &kp COLON    &kp LBKT     &kp RBKT    &kp EQUAL &kp N4  &kp N5  &kp N6 &kp KP_MULTIPLY &kp MINUS
    &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &kp TILDE   &kp N0    &kp N1  &kp N2  &kp N3 &kp FSLH        &kp PLUS
                                                 &kp LGUI &trans   &kp SPACE   &kp RET   &trans   &kp RALT
                         >;
