@@ -15,15 +15,15 @@
 
                 default_layer {
 // -----------------------------------------------------------------------------------------
-// |  ESC |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  | BKSP |
-// |  TAB |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  '  | ENT  |
-// | SHFT |  Z  |  X  |  C  |  V  |  B  |   |  N  |  M   |  ,  |  .  |  ?  | CTRL |
-//                    | GUI | LWR | SPC |   | SPC | RSE  | ALT |
+// |  TAB |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  | BKSP |
+// | SHFT |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  '  | HOME |
+// | LCTRL|  Z  |  X  |  C  |  V  |  B  |   |  N  |  M   |  ,  |  .  |  ?  |  END |
+//                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
                         bindings = <
-   &kp ESC   &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &kp BSPC
-   &kp TAB   &kp A &kp S &kp D &kp F &kp G   &kp H &kp J  &kp K     &kp L   &kp SQT  &kp RET
-   &kp LSHFT &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp QMARK &kp RCTRL
-                  &kp LGUI &mo 1 &kp SPACE   &kp SPACE &mo 2 &kp RALT
+   &kp TAB   &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &kp BSPC
+   &kp LSHFT &kp A &kp S &kp D &kp F &kp G   &kp H &kp J  &kp K     &kp L   &kp SQT  &kp HOME
+   &kp LCTRL &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp QMARK &kp END
+                  &kp LGUI &mo 1 &kp SPACE   &kp RET &mo 2 &kp ALT
                         >;
                 };
 
@@ -31,29 +31,29 @@
 // -----------------------------------------------------------------------------------------
 // |               lower_layer {
 // -----------------------------------------------------------------------------------------
-// | EXCL |  @  |  #  |  $  |  %  |  &  |   |  (  |  7  |  8  |  9  |  =  |  ^   |
-// | BTCLR| BT1 | BT2 | BT3 | BT4 |     |   |  )  |  4  |  5  |  6  |  *  |  -   |
-// |      | UND | CUT | CPY | PST | PRT |   |  0  |  1  |  2  |  3  |  /  |  +   |
-//                    | GUI |     | SPC |   | SPC |     | ALT |
+// |  !   |  @  |  #  |  $  |  %  |  ^  |   |  &  |  7  |  8  |  9  |  (  |  )  |
+// |  <   |  >  |  ;  |  :  |  [  |  ]  |   |  =  |  4  |  5  |  6  |  *  |  -  |
+// | BTCLR| BT1 | BT2 | BT3 | BT4 |  ~  |   |  0  |  1  |  2  |  3  |  /  |  +  |
+//                    | GUI |     | SPC |   | ENT |     | ALT |
                         bindings = <
-   &kp EXCL   &kp AT       &kp HASH     &kp DLLR     &kp PRCNT    &kp AMPS   &kp LPAR &kp N7  &kp N8  &kp N9  &kp EQUAL       &kp CARET
-   &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &trans     &kp RPAR &kp N4  &kp N5  &kp N6  &kp KP_MULTIPLY &kp MINUS
-   &trans     &kp LC(Z)    &kp LC(X)    &kp LC(C)    &kp LC(V)    &kp LC(P)  &kp N0   &kp N1  &kp N2  &kp N3  &kp FSLH        &kp PLUS
-                                                  &kp LGUI &trans &kp SPACE  &kp SPACE &trans &kp RALT
+   &bt EXCL   &kp AT       &kp HASH     &kp DLLR     &bt PRCNT    &kp CARET   &kp AMP   &kp N7  &kp N8  &kp N9 &kp LPAR        &kp RPAR
+   &bt GT     &bt LT       &kp SEMI     &kp COLON    &kp LBKT     &kp RBKT    &kp EQUAL &kp N4  &kp N5  &kp N6 &kp KP_MULTIPLY &kp MINUS
+   &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &kp TILDE   &kp N0    &kp N1  &kp N2  &kp N3 &kp FSLH        &kp PLUS
+                                                &kp LGUI &trans   &kp SPACE   &kp RET   &trans   &kp RALT
                         >;
                 };
 
                 raise_layer {
 // -----------------------------------------------------------------------------------------
-// |  EXT |  F3 |  F4 |  F5 | FIND| HOME|   |  [  |  F8 | F10 | F11 | F12 |  DEL |
-// | CAPS |     |  V+ | MUTE|  V- | END |   |  ]  |  <- |  ^  |  -> |  "  |  >   |
-// |      | STP | PRV | P/PS| NXT |PRTSC|   |     |     |  v  |  :  |  ;  |  <   |
-//                    | GUI |     | SPC |   | SPC |     | ALT |
+// |  ESC |  F1 |  F2 |  F3 |  F4 |  F5 |   |  F8 |  F9 | F10 | F11 | F12 |  DEL |
+// | CAPS | NUML| SCRL|     |     |  F6 |   |  F7 | LFT |  UP | RGT |  "  |  INS |
+// |  EXT | PSCR| VOL+| MUTE| VOL-| EXT2|   |     |     | DWN |     |     |      |
+//                    | GUI |     | SPC |   | ENT |     | ALT |
                         bindings = <
-   &kp C_AC_CLOSE &kp F3      &kp F4       &kp F5     &kp K_FIND    &kp HOME   &kp LBKT  &kp F8   &kp F10  &kp F11   &kp F12  &kp DEL
-   &kp CAPS       &trans      &kp K_VOL_UP &kp C_MUTE &kp K_VOL_DN  &kp END    &kp RBKT  &kp LEFT &kp UP   &kp RIGHT &kp DQT  &kp GT
-   &trans         &kp K_STOP2 &kp K_PREV   &kp K_PP   &kp K_NEXT    &kp PSCRN  &trans    &trans   &kp DOWN &kp COLON &kp SEMI &kp LT
-                                         &kp LGUI &trans &kp SPACE  &kp SPACE &trans &kp RALT
+   &kp ESC        &kp F1    &kp F2       &kp F3     &kp F4       &kp F5     &kp F8 &kp F9   &kp F10  &kp F11   &kp F12 &kp DEL
+   &kp CAPS       &kp LNLCK &kp SLCK     &trans     &trans       &kp F6     &kp F7 &kp LEFT &kp UP   &kp RIGHT &kp DQT &kp INS
+   &kp C_AC_CLOSE &kp PSCRN &kp K_VOL_UP &kp C_MUTE &kp K_VOL_DN &kp LA(F4) &trans &trans   &kp DOWN &trans    &trans  &trans
+                                         &kp LGUI &trans   &kp SPACE   &kp RET   &trans    &kp RALT
                         >;
                 };
         };
